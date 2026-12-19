@@ -29,8 +29,6 @@
     <Runtimes>CoreCLR</Runtimes>
     <Platforms>Linux</Platforms>
 
-    <Hidden>true</Hidden>
-
     <Commit>dce1aed9be7a284d87d344decb8812b1cf64900c</Commit>
 
 </PluginData>
